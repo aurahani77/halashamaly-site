@@ -149,14 +149,18 @@
   </url>
   <url>
     <loc>https://halashamaly.com/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/blog"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/blog"/>
   </url>
   <url>
+    <loc>https://halashamaly.com/blog/arabic-or-english-which-language-to-publish</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://halashamaly.com/blog/customer-reviews-and-ai-recommendations</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://halashamaly.com/blog/faq-pages-that-get-quoted</loc>
@@ -164,11 +168,11 @@
   </url>
   <url>
     <loc>https://halashamaly.com/blog/google-maps-profile-and-ai-answers</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://halashamaly.com/blog/how-ai-chooses-which-business-to-mention</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://halashamaly.com/en/blog/how-qoyod-became-the-source</loc>
@@ -179,7 +183,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/blog/how-qoyod-became-the-source</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/blog/how-qoyod-became-the-source"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/blog/how-qoyod-became-the-source"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/blog/how-qoyod-became-the-source"/>
@@ -193,7 +197,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/blog/llms-txt-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/blog/llms-txt-guide"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/blog/llms-txt-guide"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/blog/llms-txt-guide"/>
@@ -207,7 +211,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/blog/what-is-geo-vs-seo</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/blog/what-is-geo-vs-seo"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/blog/what-is-geo-vs-seo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/blog/what-is-geo-vs-seo"/>
@@ -225,6 +229,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://halashamaly.com/en/blog/product-descriptions-for-people-and-ai</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://halashamaly.com/en/blog/ten-questions-to-test-your-business-in-chatgpt</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -235,6 +243,10 @@
   <url>
     <loc>https://halashamaly.com/en/blog/write-an-about-page-ai-understands</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://halashamaly.com/en/blog/write-for-how-customers-really-ask</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://halashamaly.com/en/glossary</loc>
