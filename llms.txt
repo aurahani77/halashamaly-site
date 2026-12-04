@@ -29,6 +29,7 @@
 
 ## Blog and glossary (Arabic)
 - [Blog](https://halashamaly.com/blog): Arabic articles on GEO and AI search visibility
+- [ما هي نظرة Google العامة بالذكاء الاصطناعي ولماذا تهم المشاريع الصغيرة؟](https://halashamaly.com/blog/what-are-ai-overviews-for-small-business)
 - [العربية أم الإنجليزية: بأي لغة تنشر؟](https://halashamaly.com/blog/arabic-or-english-which-language-to-publish)
 - [صفحات الأسئلة الشائعة التي تُقتبس فعلًا](https://halashamaly.com/blog/faq-pages-that-get-quoted)
 - [هل تساعد تقييمات العملاء الذكاء الاصطناعي على ترشيحك؟](https://halashamaly.com/blog/customer-reviews-and-ai-recommendations)
