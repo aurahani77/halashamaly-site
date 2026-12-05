@@ -64,6 +64,7 @@
 
 ## Blog and glossary (English)
 - [Blog](https://halashamaly.com/en/blog): articles on GEO and AI search visibility
+- [AI Overviews, AI Mode and ChatGPT Search: What Is the Difference?](https://halashamaly.com/en/blog/ai-overviews-vs-ai-mode-vs-chatgpt-search)
 - [Write for How Your Customers Really Ask](https://halashamaly.com/en/blog/write-for-how-customers-really-ask)
 - [Product Descriptions for People and AI](https://halashamaly.com/en/blog/product-descriptions-for-people-and-ai)
 - [How to Appear in "Best in My City" Questions](https://halashamaly.com/en/blog/best-in-your-city-questions)
