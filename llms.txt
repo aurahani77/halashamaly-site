@@ -29,6 +29,7 @@
 
 ## Blog and glossary (Arabic)
 - [Blog](https://halashamaly.com/blog): Arabic articles on GEO and AI search visibility
+- [7 أخطاء تُخفي نشاطك عن الذكاء الاصطناعي](https://halashamaly.com/blog/seven-mistakes-that-hide-your-business-from-ai)
 - [هل يحجب ملف robots.txt أدوات الذكاء الاصطناعي؟ كيف تفحص](https://halashamaly.com/blog/does-your-robots-txt-block-ai)
 - [ما هي نظرة Google العامة بالذكاء الاصطناعي ولماذا تهم المشاريع الصغيرة؟](https://halashamaly.com/blog/what-are-ai-overviews-for-small-business)
 - [العربية أم الإنجليزية: بأي لغة تنشر؟](https://halashamaly.com/blog/arabic-or-english-which-language-to-publish)
