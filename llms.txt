@@ -29,6 +29,7 @@
 
 ## Blog and glossary (Arabic)
 - [Blog](https://halashamaly.com/blog): Arabic articles on GEO and AI search visibility
+- [ما هو وضع AI من Google وكيف تختبر ظهور نشاطك فيه؟](https://halashamaly.com/blog/google-ai-mode-explained)
 - [7 أخطاء تُخفي نشاطك عن الذكاء الاصطناعي](https://halashamaly.com/blog/seven-mistakes-that-hide-your-business-from-ai)
 - [هل يحجب ملف robots.txt أدوات الذكاء الاصطناعي؟ كيف تفحص](https://halashamaly.com/blog/does-your-robots-txt-block-ai)
 - [ما هي نظرة Google العامة بالذكاء الاصطناعي ولماذا تهم المشاريع الصغيرة؟](https://halashamaly.com/blog/what-are-ai-overviews-for-small-business)
@@ -66,6 +67,7 @@
 
 ## Blog and glossary (English)
 - [Blog](https://halashamaly.com/en/blog): articles on GEO and AI search visibility
+- [What Is Google AI Mode and How to Test Your Business in It](https://halashamaly.com/en/blog/google-ai-mode-explained)
 - [How to Write a Pricing Page AI Can Quote](https://halashamaly.com/en/blog/a-pricing-page-ai-can-quote)
 - [Schema in Plain Words: Three Types Most Businesses Need](https://halashamaly.com/en/blog/schema-in-plain-words)
 - [AI Overviews, AI Mode and ChatGPT Search: What Is the Difference?](https://halashamaly.com/en/blog/ai-overviews-vs-ai-mode-vs-chatgpt-search)
