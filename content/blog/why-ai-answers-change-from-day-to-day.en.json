@@ -1,0 +1,26 @@
+{
+ "slug": "why-ai-answers-change-from-day-to-day",
+ "lang": "en",
+ "date": "2026-12-25",
+ "title": "Why AI Answers Change From Day to Day",
+ "h1": "Why <span class=\"g\">AI answers change</span> from day to day",
+ "desc": "Ask ChatGPT the same question twice and the answer may differ. Here is why AI answers vary, what it means for your business, and how to measure fairly.",
+ "lead": "The same question can produce different answers across runs, users and countries. Here is why, and how to test your visibility without being fooled by one lucky or unlucky answer.",
+ "tag": "Basics",
+ "body": "<p>You test your business on ChatGPT and it names you. A week later you ask the same question and it does not. Nothing changed on your site. What happened? This is normal, and understanding it will save you from both false hope and false alarm.</p>\n\n<h2 id=\"reasons\">Why answers vary</h2>\n<ol class=\"stp\">\n<li><strong>Generation is not a lookup.</strong> These systems generate each answer, so two runs of the same question can differ in wording and in which sources they use.</li>\n<li><strong>Different users and countries.</strong> Location, language and settings can change what is shown. A question asked from Riyadh may return different sources than the same one asked from London.</li>\n<li><strong>Live sources change.</strong> When an assistant searches the web, the pages it can reach, and their order, change over time.</li>\n<li><strong>Platforms update.</strong> Models, search layers and policies are updated by the platforms, and they do not publish the exact formulas.</li>\n<li><strong>Wording matters.</strong> \"Best accountant in Jeddah\" and \"who can do my bookkeeping in Jeddah\" are different questions.</li>\n</ol>\n<p>The platforms confirm that answers vary between runs, users and countries. Nobody outside them knows the exact ranking formulas, so be wary of anyone who claims to.</p>\n\n<h2 id=\"meaning\">What this means for you</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>Do not</th><th>Do</th></tr></thead>\n<tbody>\n<tr><td>Judge from a single answer</td><td>Run the same question several times</td></tr>\n<tr><td>Celebrate one mention</td><td>Track how often you appear over a month</td></tr>\n<tr><td>Panic over one missing mention</td><td>Look at the direction over several weeks</td></tr>\n<tr><td>Test one question only</td><td>Test ten, in the words customers use</td></tr>\n</tbody>\n</table></div>\n\n<h2 id=\"method\">A fair way to test</h2>\n<ol class=\"stp\">\n<li>Write ten questions your customers really ask. Use their wording, in the language they use.</li>\n<li>Run each question three times on ChatGPT and on Google AI Mode.</li>\n<li>For each run, note if your business is mentioned, how it is described, and which competitors appear.</li>\n<li>Count mentions out of the total runs. That is your rough visibility for the month.</li>\n<li>Repeat next month under similar conditions, and compare.</li>\n</ol>\n<p>This is a practical method from my own work, not a platform standard. It will not give you a precise number, but it will show a trend. The free <a href=\"{root}tools/ai-visibility-test.html\">visibility test</a> follows the same idea in a simpler form.</p>\n\n<h2 id=\"control\">What you can control</h2>\n<ul>\n<li>Whether your pages are indexed and crawlable. Google says a page must be indexed and eligible for a snippet to be a supporting link in AI features.</li>\n<li>Whether your name, description and facts are clear and consistent. See <a href=\"{root}en/glossary/entity.html\">what an entity is</a>.</li>\n<li>Whether your pages answer real questions directly.</li>\n</ul>\n<p>You cannot control the randomness. Focus on the clarity you do control.</p>\n\n<div class=\"callout\"><p>A single good answer is not proof, and a single bad one is not failure. Track the pattern, not the moment.</p></div>\n\n<h2 id=\"next\">Next step</h2>\n<p>Pick ten questions today and record the first results. In a month, repeat. If you would like help designing the test for your market, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a>.</p>",
+ "faq": [
+  [
+   "Is it a bug when answers differ?",
+   "No. Varied answers are expected from systems that generate text, and from sources that change."
+  ],
+  [
+   "Which tool should I test with?",
+   "Test the tools your customers use, at least ChatGPT and Google AI Mode. Add others if your audience uses them."
+  ],
+  [
+   "Can I make the answer stable?",
+   "Not fully. You can make your business clearer, which raises the chance of being described correctly, but you cannot fix an answer."
+  ]
+ ],
+ "alt": null
+}

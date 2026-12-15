@@ -1,0 +1,26 @@
+{
+ "slug": "what-b2b-buyers-ask-ai-before-they-contact-a-supplier",
+ "lang": "en",
+ "date": "2026-12-23",
+ "title": "What B2B Buyers Ask AI Before They Contact a Supplier",
+ "h1": "What <span class=\"g\">B2B buyers ask AI</span> before they contact a supplier",
+ "desc": "Business buyers use AI to shortlist suppliers before they send an email. Here are the questions they ask and the pages you need to answer each one.",
+ "lead": "Before a buyer emails you, they have often asked an AI assistant about your category. These are the questions they ask and the pages that answer them.",
+ "tag": "B2B",
+ "body": "<p>Business buying has a quiet stage before the first email. A buyer opens an AI assistant and asks a few questions to build a shortlist. If your company is not part of those answers, you may never learn that you were in the race. The questions follow a pattern, and each one maps to a page you can write.</p>\n\n<h2 id=\"pattern\">The six questions behind most shortlists</h2>\n<ol class=\"stp\">\n<li><strong>\"Who are the best suppliers of X in [country or city]?\"</strong> Needs a clear service page that names the category and the places you serve.</li>\n<li><strong>\"What does X cost?\"</strong> Needs a pricing page or an honest explanation of how you price.</li>\n<li><strong>\"How long does X take?\"</strong> Needs a timeline or process page.</li>\n<li><strong>\"Is [your company] reliable?\"</strong> Needs proof: clients types, certifications, reviews, policies.</li>\n<li><strong>\"What is the difference between X and Y?\"</strong> Needs a comparison page that is fair and specific.</li>\n<li><strong>\"What do I need to prepare before ordering?\"</strong> Needs a short guide with a checklist.</li>\n</ol>\n<p>This list comes from my own practice with business-to-business sites, not from a published study. Treat it as a starting framework and add the questions your own buyers send you.</p>\n\n<h2 id=\"pages\">The page that answers each question</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>Question</th><th>Page</th><th>Opening line</th></tr></thead>\n<tbody>\n<tr><td>Who is best</td><td>Service page</td><td>We supply X to Y companies in Z.</td></tr>\n<tr><td>Cost</td><td>Pricing or quote page</td><td>Prices depend on A, B and C. Typical range: ...</td></tr>\n<tr><td>Timing</td><td>Process page</td><td>From request to delivery takes N working days.</td></tr>\n<tr><td>Reliability</td><td>About and proof page</td><td>Registered since year, serving client types.</td></tr>\n<tr><td>Comparison</td><td>Guide</td><td>X suits A. Y suits B. Here is how to choose.</td></tr>\n</tbody>\n</table></div>\n\n<h2 id=\"gulf\">A note on Gulf buyers</h2>\n<p>Many buyers in Saudi Arabia and the Gulf ask in Arabic and compare in English, or the reverse. If your buyers do both, publish your key pages in both languages and keep the details identical: same prices, same terms, same contact. Inconsistent translations create doubt. See <a href=\"{root}en/blog/keep-your-business-name-and-description-the-same-everywhere.html\">keep your business name and description the same everywhere</a>.</p>\n\n<h2 id=\"steps\">What to do this week</h2>\n<ul>\n<li>Ask your last five customers what they searched before contacting you.</li>\n<li>Turn each answer into a question and test it on ChatGPT and Google AI Mode.</li>\n<li>Check which of the six pages above you already have.</li>\n<li>Write the missing one, starting with the answer.</li>\n</ul>\n\n<div class=\"callout\"><p>Do not hide behind \"contact us for a quote\". If you cannot show a price, explain what changes it. A buyer who finds nothing will move on.</p></div>\n\n<h2 id=\"honest\">What no one can promise</h2>\n<p>Clear pages do not guarantee a mention. AI answers vary by run, user and country, and the platforms do not publish their formula. But clear pages are useful to every reader, human or machine. To see how AI describes your company today, try the free <a href=\"{root}tools/ai-visibility-test.html\">visibility test</a>. For a review of your B2B site, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a>.</p>",
+ "faq": [
+  [
+   "Should I publish customer names?",
+   "Only with written permission. If you cannot, describe the type of client and the problem solved."
+  ],
+  [
+   "Is a PDF brochure enough?",
+   "Not alone. Put the same information on web pages, which are easier to crawl and quote. The PDF can be an extra."
+  ],
+  [
+   "How many pages do I need?",
+   "Start with the six above. Quality and clarity matter more than a large number of pages."
+  ]
+ ],
+ "alt": null
+}
