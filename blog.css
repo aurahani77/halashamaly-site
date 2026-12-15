@@ -121,3 +121,19 @@ pre.code code{background:none;color:inherit;padding:0;font-size:inherit}
 .bl-more{text-align:center;margin:30px 0 0}
 .bl-more button{background:#fff;border:1px solid var(--mid);color:var(--deep);border-radius:999px;padding:12px 26px;font:inherit;font-weight:700;cursor:pointer}
 .post-cta+.post-cta{margin-top:18px}
+
+/* Before / after comparison cards */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 28px}
+.cmp>div{border-radius:20px;padding:20px 22px;border:1px solid var(--line);background:#fff}
+.cmp h4{margin:0 0 12px;font-size:17px;font-weight:700;display:flex;align-items:center;gap:10px;line-height:1.5}
+.cmp h4::before{content:"✕";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--sans);background:#F9D9D9;color:#A1282B}
+.cmp-bad{background:#FFF6F6!important;border-color:#F2CACA!important}
+.cmp-bad h4{color:#A1282B}
+.cmp-good{background:#F2FBF5!important;border-color:#BFE6CC!important}
+.cmp-good h4{color:#17693A}
+.cmp-good h4::before{content:"✓";background:#CDEFD9;color:#17693A}
+.post .cmp ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.post .cmp li{font-size:16.5px;line-height:1.8;margin:0}
+.post .cmp li b{display:block;font-size:13.5px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.post .cmp p{font-size:17px;line-height:1.9;margin:0}
+@media(max-width:700px){.cmp{grid-template-columns:1fr}}
