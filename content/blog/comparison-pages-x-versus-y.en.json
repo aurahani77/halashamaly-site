@@ -1,0 +1,26 @@
+{
+ "slug": "comparison-pages-x-versus-y",
+ "lang": "en",
+ "date": "2026-12-29",
+ "title": "Comparison Pages: Why \"X vs Y\" Pages Get Used",
+ "h1": "Comparison pages: why <span class=\"g\">\"X vs Y\"</span> pages get used",
+ "desc": "Customers often ask AI to compare options. An honest, clear comparison page can become the source it quotes. How to write one without bias and without hype.",
+ "lead": "People ask AI to compare. A fair, well-structured X versus Y page gives the assistant something to quote. Here is how to write one that is honest and useful.",
+ "tag": "Content",
+ "body": "<p>\"Which is better for a small shop: Shopify or WooCommerce?\" \"Should I hire a freelancer or an agency?\" Customers ask AI assistants to compare options all the time. A page that already contains a clear comparison is easy to quote. A page that only praises itself is not. This is why honest comparison pages are worth writing.</p>\n\n<h2 id=\"why\">Why comparison pages work</h2>\n<p>A comparison question has a specific shape: two or more options, and criteria. AI assistants need to give a balanced answer, so they look for pages that lay out criteria and differences clearly. In my practice, pages with a simple table and a short verdict are easier to summarize than long essays. This is practice, not a documented rule from any platform.</p>\n\n<h2 id=\"structure\">The structure I use</h2>\n<ol class=\"stp\">\n<li><strong>Start with the short answer.</strong> \"Choose X if you need A. Choose Y if you need B.\"</li>\n<li><strong>State your criteria.</strong> Price, time, skills needed, control, support, risk.</li>\n<li><strong>Add a table.</strong> One row per criterion, one column per option.</li>\n<li><strong>Explain the cases.</strong> Who should choose each, in two or three sentences.</li>\n<li><strong>Be honest about your side.</strong> Say where the other option is better. This builds trust and makes the page more credible.</li>\n<li><strong>Close with a next step.</strong> A checklist, a calculator or a way to contact you.</li>\n</ol>\n\n<h2 id=\"table\">Example: freelancer or agency</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>Criterion</th><th>Freelancer</th><th>Agency</th></tr></thead>\n<tbody>\n<tr><td>Cost</td><td>Usually lower</td><td>Usually higher</td></tr>\n<tr><td>Skills</td><td>One specialty, deep</td><td>A team, broader</td></tr>\n<tr><td>Capacity</td><td>Limited by one person</td><td>Can scale up</td></tr>\n<tr><td>Communication</td><td>Direct</td><td>Through an account manager</td></tr>\n<tr><td>Risk</td><td>Depends on one person</td><td>Spread across a team</td></tr>\n</tbody>\n</table></div>\n<p class=\"note\">This table is an example of structure, not a claim about every freelancer or agency.</p>\n\n<h2 id=\"rules\">Rules for honesty</h2>\n<ul>\n<li>Compare only facts you can verify. Check competitor details before you publish them, and update them.</li>\n<li>Do not insult the other option. Describe it fairly.</li>\n<li>Put the date on the page, because prices and features change.</li>\n<li>If you are one of the options, say so openly in the first paragraph.</li>\n</ul>\n\n<div class=\"callout\"><p>A comparison that makes your side win on every row will not be trusted by people, and it gives AI systems less to rely on.</p></div>\n\n<h2 id=\"ideas\">Comparison ideas for a small business</h2>\n<ul>\n<li>Your service versus doing it yourself.</li>\n<li>Two types of product you sell, and who each suits.</li>\n<li>Monthly plan versus one-time project.</li>\n<li>Local provider versus international one.</li>\n</ul>\n<p>For an example from my own field, see <a href=\"{root}en/blog/ai-overviews-vs-ai-mode-vs-chatgpt-search.html\">AI Overviews vs AI Mode vs ChatGPT Search</a>.</p>\n\n<h2 id=\"next\">Next step</h2>\n<p>Pick the question customers ask most often that starts with \"which\" or \"versus\". Write the short answer first, then the table. Afterwards, ask ChatGPT and Google AI Mode the same comparison question and see whether your page is cited. The free <a href=\"{root}tools/ai-visibility-test.html\">visibility test</a> helps you start. For a review of your content, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a>.</p>",
+ "faq": [
+  [
+   "Should I compare myself with named competitors?",
+   "You can, if you stay factual and fair. Many businesses compare categories or approaches instead of naming brands."
+  ],
+  [
+   "How often should I update a comparison page?",
+   "Check it at least twice a year, and whenever prices or features change."
+  ],
+  [
+   "Will a comparison page get me quoted by AI?",
+   "No one can promise that. A clear, honest comparison is easier to use, so it improves your chances, but results vary."
+  ]
+ ],
+ "alt": null
+}

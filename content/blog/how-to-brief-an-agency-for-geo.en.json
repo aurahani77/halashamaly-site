@@ -1,0 +1,26 @@
+{
+ "slug": "how-to-brief-an-agency-for-geo",
+ "lang": "en",
+ "date": "2026-12-27",
+ "title": "How to Brief an Agency or Freelancer for GEO Work",
+ "h1": "How to <span class=\"g\">brief an agency or freelancer</span> for GEO work",
+ "desc": "Hiring someone for GEO or AI visibility? Learn what to ask, what to refuse, and which results to expect before you sign. A short brief you can send today.",
+ "lead": "Good GEO work starts with a good brief. Here is what to ask for, what promises to refuse, and a one-page template you can send to any agency or freelancer.",
+ "tag": "Hiring",
+ "body": "<p>GEO is new, and the market is full of confident promises. As a business owner you do not need to understand every technical detail. You need a clear brief, honest answers and a way to check the work. This guide is written from the side of someone who does this work, so I know which promises are real and which are not.</p>\n\n<h2 id=\"ask\">What to ask for</h2>\n<ol class=\"stp\">\n<li><strong>A starting audit.</strong> A report that shows how AI tools describe your business today, using questions your customers actually ask.</li>\n<li><strong>A written scope.</strong> Which pages, which languages, which markets, how many articles, how often.</li>\n<li><strong>Named deliverables.</strong> For example: rewritten service pages, an FAQ section, structured data, an entity description, a monthly report.</li>\n<li><strong>A measurement plan.</strong> Which questions will be tested, on which tools, how often, and how results are recorded. See <a href=\"{root}en/blog/ten-questions-to-test-your-business-in-chatgpt.html\">10 questions to ask ChatGPT about your business</a>.</li>\n<li><strong>Access rules.</strong> Who edits your site, how changes are approved, and who owns the content afterwards.</li>\n</ol>\n\n<h2 id=\"refuse\">What to refuse</h2>\n<ul>\n<li><strong>Guaranteed mentions or rankings.</strong> No one controls the platforms. AI answers vary by run, user and country.</li>\n<li><strong>Secret formulas.</strong> Nobody outside the platforms knows the exact ranking rules. Be careful with anyone who claims to.</li>\n<li><strong>Fake reviews or fake mentions.</strong> They create risk and do not build real trust.</li>\n<li><strong>Mass generated pages.</strong> Hundreds of near-identical pages rarely help and can hurt your site's quality.</li>\n<li><strong>Vague reports.</strong> \"Visibility improved\" without questions, dates and sources is not a report.</li>\n</ul>\n\n<h2 id=\"table\">Good answers and warning signs</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>You ask</th><th>Good answer</th><th>Warning sign</th></tr></thead>\n<tbody>\n<tr><td>Can you guarantee a mention?</td><td>No, here is what I can control.</td><td>Yes, in 30 days.</td></tr>\n<tr><td>How will you measure?</td><td>Fixed questions, repeated monthly.</td><td>Our proprietary score.</td></tr>\n<tr><td>What will you change on my site?</td><td>A list of pages and fixes.</td><td>Leave it to us.</td></tr>\n<tr><td>Can I see past work?</td><td>Case studies with context.</td><td>Only logos.</td></tr>\n</tbody>\n</table></div>\n\n<h2 id=\"template\">A one-page brief you can send</h2>\n<ul>\n<li>Business, website, countries and languages.</li>\n<li>Five customer questions you want to be named for.</li>\n<li>Three competitors you watch.</li>\n<li>What is already published, and what you can change yourself.</li>\n<li>Your budget range and your decision date.</li>\n<li>Your goal in your own words, for example \"more quote requests from Saudi Arabia\".</li>\n</ul>\n\n<h2 id=\"check\">How to check the work</h2>\n<p>After the first month, ask for the same test they ran at the start. Compare before and after. Ask what changed on your site, and check that the changes are live. Look at Search Console for indexing and impressions. Real progress is small and visible: better descriptions, clearer pages, steady measurement.</p>\n\n<div class=\"callout\"><p>The best sign of a good consultant is that they explain what they cannot promise.</p></div>\n\n<h2 id=\"me\">About my own work</h2>\n<p>I do GEO and SEO for businesses in the Gulf, and I follow these same rules with my clients: audit first, written scope, honest reporting. You can read how I worked with Qoyod in the <a href=\"{root}qoyod.html\">case study</a>. If you want to send me a brief, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a> and request a quote.</p>",
+ "faq": [
+  [
+   "Should I hire an agency or a freelancer?",
+   "Either can work. Choose based on scope, communication and proof of past work, not company size."
+  ],
+  [
+   "How long should the first contract be?",
+   "Start with an audit and a short first phase, then extend if the work is clear and measured."
+  ],
+  [
+   "Who owns the content?",
+   "Agree in writing that you own everything published on your site and profiles."
+  ]
+ ],
+ "alt": null
+}

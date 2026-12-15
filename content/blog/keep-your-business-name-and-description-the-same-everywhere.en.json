@@ -1,0 +1,26 @@
+{
+ "slug": "keep-your-business-name-and-description-the-same-everywhere",
+ "lang": "en",
+ "date": "2026-12-19",
+ "title": "Keep Your Business Name and Description the Same Everywhere",
+ "h1": "Keep your business <span class=\"g\">name and description</span> the same everywhere",
+ "desc": "If your business is described differently on your site, Maps and social profiles, AI may get it wrong. A simple checklist to make the name and description consistent.",
+ "lead": "AI tools learn who you are from many places. When those places disagree, the answer gets blurry. Pick one name and one description, then use them everywhere.",
+ "tag": "Basics",
+ "body": "<p>Search your own business name on three sites: your website, Google Maps and Instagram. Do they say the same thing? For many small businesses they do not. One page says \"premium perfumes\", another says \"gifts and accessories\", a third uses a different spelling of the name. This article shows how to fix that in an afternoon.</p>\n\n<h2 id=\"why\">Why consistency matters</h2>\n<p>AI assistants and search engines do not see your business in one place. They see your site, your listings, your profiles and what others write about you. When these sources agree on the name, the category and the location, the picture is clear. When they disagree, the system has to guess. This is what I call an unclear entity. Read the short definition: <a href=\"{root}en/glossary/entity.html\">what an entity is</a>.</p>\n<p>It is not a theory. When I worked on Forlanso, AI tools classified it as a freelance marketplace. We fixed one category definition and repeated it across sources, and the tools I tracked began to describe it correctly. That was my experience on one project, not a guarantee for every business.</p>\n\n<h2 id=\"steps\">The five-step fix</h2>\n<ol class=\"stp\">\n<li><strong>Choose the exact name.</strong> One spelling in Arabic and one in English. Decide on capital letters, spacing and any suffix such as \"LLC\".</li>\n<li><strong>Write a two-sentence description.</strong> Who you are, what you sell, who it is for and where. No slogans, no adjectives like \"leading\".</li>\n<li><strong>Write a short version.</strong> About 15 words, for bios and directory fields.</li>\n<li><strong>List every place your business appears.</strong> Website footer, About page, Google Maps, Instagram, Facebook, LinkedIn, WhatsApp Business, directories, marketplaces.</li>\n<li><strong>Update them one by one.</strong> Paste the same text. Tick each place off.</li>\n</ol>\n\n<h2 id=\"table\">Checklist</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>Where</th><th>What to match</th></tr></thead>\n<tbody>\n<tr><td>Website home and About</td><td>Name, description, city, contact</td></tr>\n<tr><td>Google Maps profile</td><td>Name, category, address, phone, hours</td></tr>\n<tr><td>Instagram and Facebook</td><td>Name, bio, link to site</td></tr>\n<tr><td>LinkedIn</td><td>Name, description, website</td></tr>\n<tr><td>Directories and marketplaces</td><td>Name, address, phone, same description</td></tr>\n</tbody>\n</table></div>\n\n<h2 id=\"details\">Small details that cause confusion</h2>\n<ul>\n<li>An old phone number or address left on a directory.</li>\n<li>A previous business name still used on one profile.</li>\n<li>Different categories on Maps and on your site.</li>\n<li>A description that lists ten services when you specialize in two.</li>\n</ul>\n\n<div class=\"callout\"><p>Say what you are not, if people confuse you with something else. A single clear sentence can prevent a wrong label.</p></div>\n\n<h2 id=\"more\">Add structured data</h2>\n<p>Once the text is consistent, you can describe your business with <a href=\"{root}en/glossary/schema.html\">Schema markup</a> of type Organization or LocalBusiness. Google documents structured data as a way to describe a page, and it must match what visitors see. It does not guarantee any feature, so treat it as a clean description, not a trick.</p>\n\n<h2 id=\"check\">How to check the result</h2>\n<p>After a few weeks, ask ChatGPT and Google AI Mode: \"What is [your business]?\" Compare the answer with your description. Repeat monthly. The free <a href=\"{root}tools/ai-visibility-test.html\">visibility test</a> gives you a simple structure for this. If you want help, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a>.</p>",
+ "faq": [
+  [
+   "Should the Arabic and English names be the same?",
+   "They should each be consistent within their language, and you should keep the pairing stable so people can link the two."
+  ],
+  [
+   "How long until AI shows the corrected description?",
+   "There is no fixed time. Engines update on their own schedules, so check monthly and stay patient."
+  ],
+  [
+   "Do I need to change my logo?",
+   "No. The goal is consistent text: name, description, category, location and contact details."
+  ]
+ ],
+ "alt": null
+}

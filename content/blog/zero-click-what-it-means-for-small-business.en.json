@@ -1,0 +1,26 @@
+{
+ "slug": "zero-click-what-it-means-for-small-business",
+ "lang": "en",
+ "date": "2026-12-31",
+ "title": "Zero-Click Answers: What They Mean for Your Traffic",
+ "h1": "<span class=\"g\">Zero-click answers</span>: what they mean for your traffic",
+ "desc": "More searches end on the results page without a click. What zero-click means for a small business, what to measure instead of visits, and how to respond.",
+ "lead": "When the answer is shown on the results page, fewer people click. That changes how you should measure success. Here is what to track and what to do.",
+ "tag": "Strategy",
+ "body": "<p>You publish a good article. It ranks. It is even quoted in an AI answer. Yet your visits are flat. This is the zero-click effect: the searcher gets what they need on the results page or in the AI answer, and does not visit your site. It is not a failure of your content, but it does change how you should measure it.</p>\n\n<h2 id=\"what\">What zero-click means</h2>\n<p>A zero-click search is one that ends without a visit to any website. Examples include a short answer box, a map pack with phone numbers, an AI Overview, or an AI assistant's reply. For the short definition, see <a href=\"{root}en/glossary/zero-click.html\">zero-click</a>. I cannot give you reliable percentages for your own market, so I will not quote any here. Check your own Search Console data instead.</p>\n\n<h2 id=\"signs\">How to see it in your own data</h2>\n<ul>\n<li>Impressions rise while clicks stay flat or fall.</li>\n<li>Your average position is good, but click-through rate is low.</li>\n<li>Informational questions lose visits first, while \"buy\" and \"near me\" queries behave differently.</li>\n</ul>\n<p>In my own Search Console, for example, some glossary pages show many impressions and almost no clicks. That is a sign people get the short answer and move on.</p>\n\n<h2 id=\"measure\">Measure more than visits</h2>\n<div class=\"tbl-wrap\"><table>\n<thead><tr><th>Measure</th><th>Where to find it</th></tr></thead>\n<tbody>\n<tr><td>Impressions</td><td>Search Console, Performance</td></tr>\n<tr><td>Mentions in AI answers</td><td>Your monthly test of customer questions</td></tr>\n<tr><td>Direct actions</td><td>Calls, WhatsApp messages, quote requests</td></tr>\n<tr><td>Branded searches</td><td>Search Console queries containing your name</td></tr>\n<tr><td>Where customers say they found you</td><td>Ask each new customer</td></tr>\n</tbody>\n</table></div>\n<p>A mention in an answer can bring a customer who later searches your name or messages you directly, without a click that shows up in analytics.</p>\n\n<h2 id=\"respond\">How to respond</h2>\n<ol class=\"stp\">\n<li><strong>Be the source.</strong> Write answer-first pages so you are the one being quoted. See <a href=\"{root}en/blog/answer-first-content.html\">answer-first content</a>.</li>\n<li><strong>Make the next step obvious.</strong> If someone does click, show a phone number, a WhatsApp button or a clear offer on the first screen.</li>\n<li><strong>Cover what an answer cannot.</strong> Tools, templates, prices, calculators and examples give people a reason to visit.</li>\n<li><strong>Keep your local profile strong.</strong> For local businesses, Maps actions such as calls and directions can matter more than site visits.</li>\n<li><strong>Track trends monthly.</strong> Look at impressions, mentions and enquiries together.</li>\n</ol>\n\n<div class=\"callout\"><p>Fewer clicks do not always mean less business. The question is whether the right people know your name and can reach you easily.</p></div>\n\n<h2 id=\"honest\">What is uncertain</h2>\n<p>How much traffic any given site loses to AI answers varies by topic, language and country, and I have no verified numbers for your market. Treat claims of exact percentages with caution, including from vendors.</p>\n<p>To see where you stand, run the free <a href=\"{root}tools/ai-visibility-test.html\">visibility test</a>. For a review of how your site can be quoted and still bring enquiries, see my <a href=\"{root}geo-consultant.html\">GEO consulting service</a>.</p>",
+ "faq": [
+  [
+   "Does zero-click mean SEO is dead?",
+   "No. Pages still need to be indexed and useful to be quoted. What changes is how you measure success."
+  ],
+  [
+   "Should I stop writing informational articles?",
+   "No, but pair them with a clear next step and with content that gives more than a short answer."
+  ],
+  [
+   "What is the best metric to watch?",
+   "Watch enquiries and where customers say they found you, together with impressions and mentions."
+  ]
+ ],
+ "alt": null
+}

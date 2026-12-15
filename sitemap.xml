@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://halashamaly.com/forlanso</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/forlanso"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/forlanso"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/forlanso"/>
@@ -15,22 +15,36 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/forlanso"/>
   </url>
   <url>
+    <loc>https://halashamaly.com/geo-consultant</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/geo-consultant"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/geo-consultant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/geo-consultant"/>
+  </url>
+  <url>
+    <loc>https://halashamaly.com/ar/geo-consultant</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/geo-consultant"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/geo-consultant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/geo-consultant"/>
+  </url>
+  <url>
     <loc>https://halashamaly.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/"/>
   </url>
   <url>
     <loc>https://halashamaly.com/ar/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/"/>
   </url>
   <url>
     <loc>https://halashamaly.com/pioneer-group</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/pioneer-group"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/pioneer-group"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/pioneer-group"/>
@@ -44,7 +58,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/point-market</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/point-market"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/point-market"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/point-market"/>
@@ -72,21 +86,21 @@
   </url>
   <url>
     <loc>https://halashamaly.com/qoyod</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/qoyod"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/qoyod"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/qoyod"/>
   </url>
   <url>
     <loc>https://halashamaly.com/ar/qoyod</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/qoyod"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/qoyod"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/qoyod"/>
   </url>
   <url>
     <loc>https://halashamaly.com/tools/ai-visibility-checklist</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/tools/ai-visibility-checklist"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/tools/ai-visibility-checklist"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/tools/ai-visibility-checklist"/>
@@ -128,7 +142,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/work</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/work"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/ar/work"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/work"/>
@@ -383,7 +397,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/glossary/entity</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/glossary/entity"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/glossary/entity"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/glossary/entity"/>
@@ -481,7 +495,7 @@
   </url>
   <url>
     <loc>https://halashamaly.com/glossary/seo</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://halashamaly.com/en/glossary/seo"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://halashamaly.com/glossary/seo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://halashamaly.com/en/glossary/seo"/>
