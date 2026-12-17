@@ -71,6 +71,7 @@
 
 ## Blog and glossary (English)
 - [Blog](https://halashamaly.com/en/blog): articles on GEO and AI search visibility
+- [How a B2B HR or Recruiting Company Gets Mentioned by AI: 7 Steps](https://halashamaly.com/en/blog/how-a-b2b-hr-company-gets-mentioned-by-ai)
 - [What Is Google AI Mode and How to Test Your Business in It](https://halashamaly.com/en/blog/google-ai-mode-explained)
 - [How to Write a Pricing Page AI Can Quote](https://halashamaly.com/en/blog/a-pricing-page-ai-can-quote)
 - [Schema in Plain Words: Three Types Most Businesses Need](https://halashamaly.com/en/blog/schema-in-plain-words)
