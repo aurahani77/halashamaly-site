@@ -31,6 +31,7 @@
 
 ## Blog and glossary (Arabic)
 - [Blog](https://halashamaly.com/blog): Arabic articles on GEO and AI search visibility
+- [كيف تكتب صفحة خدمة تجيب أولًا: السعر والمنطقة والدليل](https://halashamaly.com/blog/write-a-service-page-answer-first)
 - [كيف يُذكر متجر العطور ومستحضرات التجميل حين يسأل العملاء الذكاء الاصطناعي](https://halashamaly.com/blog/how-a-perfume-and-cosmetics-store-gets-mentioned-by-ai)
 - [تحسين محركات البحث للمشاريع الصغيرة: من أين تبدأ؟ SEO أم GEO؟](https://halashamaly.com/blog/seo-or-geo-where-to-start)
 - [ما هو وضع AI من Google وكيف تختبر ظهور نشاطك فيه؟](https://halashamaly.com/blog/google-ai-mode-explained)
